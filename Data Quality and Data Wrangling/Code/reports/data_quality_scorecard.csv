@@ -1,0 +1,6 @@
+Dimension,Score,Primary Indicator
+Completeness,96.85,Average completeness across core dataset columns
+Uniqueness,99.03,Exact duplicate records
+Validity,97.58,Negative quantities and non-positive prices
+Consistency,84.03,StockCodes with multiple descriptions
+Overall,94.37,Unweighted average of four data-quality dimensions

@@ -1,0 +1,9 @@
+column,data_type,record_count,non_null_count,missing_count,missing_percentage,unique_count,unique_percentage
+InvoiceNo,object,541909,541909,0,0.0,25900,4.78
+StockCode,object,541909,541909,0,0.0,4070,0.75
+Description,object,541909,540455,1454,0.27,4223,0.78
+Quantity,int64,541909,541909,0,0.0,722,0.13
+InvoiceDate,object,541909,541909,0,0.0,23260,4.29
+UnitPrice,float64,541909,541909,0,0.0,1630,0.3
+CustomerID,float64,541909,406829,135080,24.93,4372,0.81
+Country,object,541909,541909,0,0.0,38,0.01

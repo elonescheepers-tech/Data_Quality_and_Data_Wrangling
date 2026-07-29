@@ -1,0 +1,5 @@
+metric,value
+total_records,541909.0
+exact_duplicate_records_including_all_copies,10147.0
+duplicate_rows_after_first_occurrence,5268.0
+duplicate_percentage,0.97

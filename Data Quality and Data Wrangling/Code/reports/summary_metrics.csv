@@ -1,0 +1,2 @@
+total_records,total_columns,exact_duplicate_rows,duplicate_percentage,missing_customer_id,missing_customer_id_percentage,missing_description,missing_description_percentage,negative_quantity_records,non_positive_price_records,invalid_date_records,product_codes_with_multiple_descriptions,quality_rules_evaluated
+541909,8,5268,0.97,135080,24.93,1454,0.27,10624,2517,0,650,6

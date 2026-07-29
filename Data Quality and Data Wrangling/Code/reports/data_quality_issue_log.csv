@@ -1,0 +1,7 @@
+Dimension,Issue,Affected Records,Percentage of Records,Potential Business Impact,Recommended Action
+Completeness,Missing CustomerID,135080,24.93,"Limits customer-level analytics, segmentation and customer relationship management.",Investigate whether missing identifiers represent legitimate anonymous purchases or failures in customer-data integration.
+Completeness,Missing Description,1454,0.27,Reduces product interpretability and may affect reporting and analysis.,Reference a governed Product Master and validate product descriptions during ingestion.
+Uniqueness,Exact duplicate records,5268,0.97,May result in double counting and incorrect transaction-level reporting.,"Introduce business-key validation, duplicate detection and data lineage."
+Validity,Negative Quantity,10624,1.96,"May represent returns, cancellations, corrections or erroneous transactions.",Introduce an explicit TransactionType and business rules for returns and cancellations.
+Validity,UnitPrice <= 0,2517,0.46,May affect revenue calculations and financial reporting.,"Validate zero and negative prices against legitimate promotions, samples and corrections."
+Consistency,StockCodes with multiple descriptions,650,15.97,Indicates potential product master-data inconsistency and may affect reporting.,Establish a governed Product Master with standardised product identifiers and descriptions.

@@ -1,0 +1,7 @@
+dimension,rule_id,description,failed_records,failure_percentage,interpretation
+Completeness,C001,CustomerID should be present where customer identification is required.,135080,24.93,Missing IDs may be legitimate for anonymous or guest transactions. Business rules must distinguish legitimate absence from data-capture failure.
+Completeness,C002,Description should be present for product transactions.,1454,0.27,Missing descriptions may be candidates for enrichment from a trusted product master.
+Validity,V001,Quantity should not equal zero.,0,0.0,Zero quantities may indicate technical or business exceptions and should be investigated.
+Validity,V002,UnitPrice should be greater than zero.,2517,0.46,"Non-positive prices may represent free items, corrections, or errors. They should be classified rather than automatically deleted."
+Consistency,S001,Negative quantities should have an explicit return or cancellation meaning.,10624,1.96,Negative quantities can be legitimate returns or cancellations. A transaction-type attribute is recommended.
+Validity,V003,InvoiceDate should be parseable as a valid datetime.,0,0.0,Unparseable dates cannot be reliably used for temporal analysis.

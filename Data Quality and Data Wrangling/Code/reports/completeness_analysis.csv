@@ -1,0 +1,12 @@
+Column,Total Records,Missing Records,Missing Percentage,Complete Records,Completeness Percentage
+InvoiceNo,541909,0,0.0,541909,100.0
+StockCode,541909,0,0.0,541909,100.0
+Description,541909,1454,0.27,540455,99.73
+Quantity,541909,0,0.0,541909,100.0
+InvoiceDate,541909,0,0.0,541909,100.0
+UnitPrice,541909,0,0.0,541909,100.0
+CustomerID,541909,135080,24.93,406829,75.07
+Country,541909,0,0.0,541909,100.0
+CustomerID_numeric,541909,135080,24.93,406829,75.07
+TransactionValue,541909,0,0.0,541909,100.0
+YearMonth,541909,0,0.0,541909,100.0

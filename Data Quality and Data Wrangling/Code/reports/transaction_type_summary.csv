@@ -1,0 +1,5 @@
+transaction_type,record_count,percentage
+Standard / other,530104,97.82
+Cancellation invoice,9288,1.71
+Return / negative quantity,1336,0.25
+Zero or negative price,1181,0.22
